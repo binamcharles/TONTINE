@@ -30,6 +30,7 @@
        int m_taux;
     };
     class penalite : public operation{
+public:
         penalite(int membre_id, long montant) : operation(membre_id, montant){}
         long effet_sur_la_caisse() const override{return montant(); }
         const char* type() const override{ return "Penalite";}
