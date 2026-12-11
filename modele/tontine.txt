@@ -1,0 +1,33 @@
+C:\Users\Utilisateur\Desktop\Gap> cd TONTINE
+C:\Users\Utilisateur\Desktop\Gap\TONTINE> cd modele
+C:\Users\Utilisateur\Desktop\Gap\TONTINE\modele> dir *.cpp
+
+
+    Répertoire : C:\Users\Utilisateur\Desktop\Gap\TONTINE\modele
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        2026-12-09   8:11 AM            349 membre.cpp
+-a----        2026-12-09   8:24 AM            638 operation.cpp
+-a----        2026-12-09   9:26 AM            783 tontine.cpp
+
+
+C:\Users\Utilisateur\Desktop\Gap\TONTINE\modele> g++ -std=c++17 -Wall -Wextra membre.cpp operation.cpp tontine.cpp -o tontine.exe
+membre.cpp:2:55: warning: field 'm_id' will be initialized after field 'm_nom' [-Wreorder-ctor]
+    2 |     membre::membre(int id, const std:: string& nom) : m_id(id), m_nom(nom), m_actif(true) {}
+      |                                                       ^~~~~~~~  ~~~~~~~~~~
+      |                                                       m_nom(nom)m_id(id)
+1 warning generated.
+In file included from operation.cpp:1:
+./operation.h:29:12: warning: private field 'm_echeance' is not used [-Wunused-private-field]
+   29 |        int m_echeance;
+      |            ^
+1 warning generated.
+C:\Users\Utilisateur\Desktop\Gap\TONTINE\modelem .\tontine.exe
+Caisse apres Cotisation : 15000
+Caisse apres pret: 7000
+Caisse apres penalite : 8000
+Caisse apres remboursement : 16800
+Nb membres ; 2
+Nb actifs : 2
