@@ -26,4 +26,8 @@ Aussi les README, DECISIONS, MESURES, CREDITS ET LES RAPPORT
 ## Organisation
 - on fait le point sur l'avance du projet chaque samedi soir sur WhatsApp ou sur une autre application de communication.
 - en cas de désaccordons s'assoie et réglons d'abord entre nous le désaccord. Puis on ecrit la decision prise dans "DECISION.md" 
+<<<<<<< HEAD
 - Si l'un a une semaine chargée, échangez les taches, sans laisser l'autre sans commit.
+=======
+- Si l'un a une semaine chargée, échangez les taches, sans laisser l'autre sans commit.
+>>>>>>> 7d3bfae18724eabaf8bb43e0b9ccbbff49bb3d69
