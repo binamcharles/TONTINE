@@ -1,0 +1,19 @@
+# jcdb/1  Jenga Compilation DataBase
+compiler	C:/Users/PAGE/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/x86_64-w64-mingw32-clang++.exe
+msvc	0
+project	Modele
+dir	D:\Projets\TONTINE_GITHUB\modele
+std	c++17
+inc	D:\Projets\TONTINE_GITHUB\modele
+inc	D:\Projets\TONTINE_GITHUB\Kits\NKCanvas\include
+project	Tests
+dir	D:\Projets\TONTINE_GITHUB\tests
+std	c++17
+inc	D:\Projets\TONTINE_GITHUB\modele
+inc	D:\Projets\TONTINE_GITHUB\Kits\NKCanvas\include
+project	Ecran
+dir	D:\Projets\TONTINE_GITHUB\ecran
+std	c++17
+inc	D:\Projets\TONTINE_GITHUB\modele
+inc	D:\Projets\TONTINE_GITHUB\Kits\NKCanvas\include
+inc	C:\Users\PAGE\Desktop\NKCanvas\include

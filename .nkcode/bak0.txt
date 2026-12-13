@@ -1,0 +1,47 @@
+from Jenga import *
+from Jenga.GlobalToolchains import RegisterJengaGlobalToolchains
+
+with workspace("tontine"):
+    RegisterJengaGlobalToolchains()
+    loadkit("C:/Users/PAGE/Desktop/NKCanvas")
+    configurations(["Debug", "Release"])
+    targetoses([TargetOS.WINDOWS])
+    targetarchs([TargetArch.X86_64])
+    startproject("Ecran")
+
+    with project("Modele"):
+        staticlib()
+        language("C++")
+        cppdialect("C++17")
+        location("modele")
+        files(["*.cpp"])
+        includedirs([".", "%{wks.location}/Kits/NKCanvas/include"])
+
+        with filter("system:Windows"):
+            usetoolchain("clang-mingw")
+
+    with project("Tests"):
+        consoleapp()
+        language("C++")
+        cppdialect("C++17")
+        location("tests")
+        files(["*.cpp"])
+        includedirs(["../modele", "%{wks.location}/Kits/NKCanvas/include"])
+        links(["Modele"])
+        dependson(["Modele"])
+
+        with filter("system:Windows"):
+            usetoolchain("clang-mingw")
+    with project("Ecran"):
+        windowedapp()
+        language("C++")
+        cppdialect("C++17")
+        location("ecran")
+        files(["src/*.cpp"])
+        includedirs(["../modele", "%{wks.location}/Kits/NKCanvas/include"])
+        links(["Modele"])
+        dependson(["Modele"])
+        usenkcanvas()
+
+        with filter("system:Windows"):
+            usetoolchain("clang-mingw")

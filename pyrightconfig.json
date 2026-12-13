@@ -15,8 +15,8 @@
     "reportUndefinedVariable": "warning",
     "reportWildcardImportFromLibrary": "none",
     "extraPaths": [
-        "C:/Users/Utilisateur/AppData/Local/Programs/NKCode/tools/jenga-src",
+        "C:/Users/PAGE/AppData/Local/Programs/NKCode/tools/jenga-src",
         ".jenga/typings"
     ],
-    "_jengaIdeConfigVersion": "69a30e59def6c3ca"
+    "_jengaIdeConfigVersion": "d629b726e7451ef6"
 }

@@ -1,0 +1,54 @@
+[2026-12-13 23:57:02.335] [WRN] [default] [NkContextFactory.cpp:46 in Create] -> [NkContextFactory][DBG] Create begin api=DirectX 11
+[2026-12-13 23:57:02.336] [INF] [default] [NkGpuPolicy.cpp:114 in ApplyPreContext] -> [NkGpuPolicy] api=DirectX 11 pref=Default vendor=Any adapterIndex=-1
+[2026-12-13 23:57:02.336] [WRN] [default] [NkContextFactory.cpp:95 in Create] -> [NkContextFactory][DBG] Context allocated ptr=0x22a23ea6188
+[2026-12-13 23:57:02.336] [WRN] [default] [NkContextFactory.cpp:97 in Create] -> [NkContextFactory][DBG] Initialize begin
+[2026-12-13 23:57:02.390] [INF] [default] [NkDX11Context.cpp:208 in CreateDeviceAndSwapchain] -> [NkDX11] D3D11CreateDevice OK with 11_1+ (chosen FL=0xB100)
+
+[2026-12-13 23:57:02.391] [INF] [default] [NkDX11Context.cpp:242 in CreateDeviceAndSwapchain] -> [NkDX11] Using adapter #0 vendor=0x8086 device=0x9BC4
+
+[2026-12-13 23:57:02.397] [INF] [default] [NkDX11Context.cpp:269 in CreateDeviceAndSwapchain] -> [NkDX11] Device+Swapchain OK (feature level B100, VRAM 128 MB)
+
+[2026-12-13 23:57:02.398] [INF] [default] [NkDX11Context.cpp:144 in Initialize] -> [NkDX11] Ready a?" DirectX 11 | VRAM 128 MB
+
+[2026-12-13 23:57:02.399] [WRN] [default] [NkContextFactory.cpp:103 in Create] -> [NkContextFactory][DBG] Initialize success
+[2026-12-13 23:57:02.399] [INF] [default] [NkContextFactory.cpp:105 in Create] -> [NkContextFactory] Context created: DirectX 11
+
+[2026-12-13 23:57:02.399] [INF] [default] [NkRenderer2DFactory.cpp:39 in Create] -> [NkRenderer2DFactory] Creating 2D renderer for API: DirectX 11
+[2026-12-13 23:57:02.413] [INF] [default] [NkDX11Renderer2D.cpp:317 in Initialize] -> [NkDX11-2D] Initialized
+[2026-12-13 23:57:02.414] [INF] [default] [NkRenderer2DFactory.cpp:102 in Create] -> [NkRenderer2DFactory] 2D renderer created: DirectX 11
+[2026-12-13 23:57:02.442] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 18px
+
+[2026-12-13 23:57:02.444] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():189 glyphes rasterises, atlas 512x512, 179 points non nuls
+
+[2026-12-13 23:57:02.474] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 16px
+
+[2026-12-13 23:57:02.477] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():189 glyphes rasterises, atlas 512x512, 148 points non nuls
+
+[2026-12-13 23:57:02.505] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 9px
+
+[2026-12-13 23:57:02.507] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():189 glyphes rasterises, atlas 512x512, 53 points non nuls
+
+[2026-12-13 23:57:02.536] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 10px
+
+[2026-12-13 23:57:02.538] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():189 glyphes rasterises, atlas 512x512, 78 points non nuls
+
+[2026-12-13 23:57:02.563] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 13px
+
+[2026-12-13 23:57:02.565] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():189 glyphes rasterises, atlas 512x512, 110 points non nuls
+
+[2026-12-13 23:57:02.589] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 11px
+
+[2026-12-13 23:57:02.591] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():189 glyphes rasterises, atlas 512x512, 86 points non nuls
+
+[2026-12-13 23:57:02.615] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 25px
+
+[2026-12-13 23:57:02.617] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():189 glyphes rasterises, atlas 512x512, 309 points non nuls
+
+[2026-12-13 23:57:02.641] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 20px
+
+[2026-12-13 23:57:02.644] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():189 glyphes rasterises, atlas 512x512, 206 points non nuls
+
+[2026-12-13 23:57:02.668] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 15px
+
+[2026-12-13 23:57:02.669] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():189 glyphes rasterises, atlas 512x512, 149 points non nuls
+
