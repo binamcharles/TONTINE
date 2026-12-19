@@ -31,5 +31,19 @@ Rien cette semaine
     Ecrire écran\: crée etat_de_ecran ficher ".h" et ".cpp", application.h et application.cpp
 
 
-
-
+## Semaine 3
+### ce que j'ai fait
+Durant cette seamaine, j'ai tout d'abord regler mon probleme de commit.
+    Ensuite, j'ai re-cree un nouveau dossier car mon jenga ne marchait pas. Du coup, j'ai transferer mon ancien travail vers mon nouveau dossier et lie mes commit avec mon compte.
+    J'ai aussi ecrit un code pour repondre a la demande de la cliente cet a dire, si un client s'en vas, s'il rembourse un pret qu'es-ce qui vas arriver a la caisse de la cotisation.
+    puis, j'ai demandais a Afana de refaire le code console pour Test qui vas nous permettre de Tester le modele(la logique de l'application).
+### Ce qui m'as résisté :
+ En faisant un push forcer, pour mon nouveau dossier j'ai efface tous les ancien commit de mon binom.
+ Ce n'etait pas facile de transferer mes commit.
+ 
+ ### Ce que j'ai fait ensuite :
+    Ecrire les classe dans modèle/ : les ficher .cpp,
+    Ecrire dans modele\ : requete.cpp, requete.h, ajouter certaine ligne de code a operation.h et operation.cpp
+    
+ 
+ 
