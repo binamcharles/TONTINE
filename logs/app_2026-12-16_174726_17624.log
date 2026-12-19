@@ -1,0 +1,150 @@
+[2026-12-16 17:47:26.255] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 26px
+
+[2026-12-16 17:47:26.276] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 2048x2048, 2920 points non nuls
+
+[2026-12-16 17:47:26.287] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 21px
+
+[2026-12-16 17:47:26.308] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 2048x2048, 2125 points non nuls
+
+[2026-12-16 17:47:26.319] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 16px
+
+[2026-12-16 17:47:26.334] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 1024x1024, 1348 points non nuls
+
+[2026-12-16 17:47:26.352] [INF] [default] [NkAppFonts.h:25 in NkLoadFallbackFonts] -> [NKCode] polices de repli : C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/
+
+[2026-12-16 17:47:26.398] [WRN] [default] [NkContextFactory.cpp:46 in Create] -> [NkContextFactory][DBG] Create begin api=DirectX 11
+[2026-12-16 17:47:26.398] [INF] [default] [NkGpuPolicy.cpp:114 in ApplyPreContext] -> [NkGpuPolicy] api=DirectX 11 pref=Default vendor=Any adapterIndex=-1
+[2026-12-16 17:47:26.398] [WRN] [default] [NkContextFactory.cpp:95 in Create] -> [NkContextFactory][DBG] Context allocated ptr=0x172c42a8338
+[2026-12-16 17:47:26.399] [WRN] [default] [NkContextFactory.cpp:97 in Create] -> [NkContextFactory][DBG] Initialize begin
+[2026-12-16 17:47:26.431] [INF] [default] [NkDX11Context.cpp:208 in CreateDeviceAndSwapchain] -> [NkDX11] D3D11CreateDevice OK with 11_1+ (chosen FL=0xB100)
+
+[2026-12-16 17:47:26.431] [INF] [default] [NkDX11Context.cpp:242 in CreateDeviceAndSwapchain] -> [NkDX11] Using adapter #0 vendor=0x8086 device=0x1616
+
+[2026-12-16 17:47:26.436] [INF] [default] [NkDX11Context.cpp:269 in CreateDeviceAndSwapchain] -> [NkDX11] Device+Swapchain OK (feature level B100, VRAM 128 MB)
+
+[2026-12-16 17:47:26.448] [INF] [default] [NkDX11Context.cpp:144 in Initialize] -> [NkDX11] Ready a?" DirectX 11 | VRAM 128 MB
+
+[2026-12-16 17:47:26.448] [WRN] [default] [NkContextFactory.cpp:103 in Create] -> [NkContextFactory][DBG] Initialize success
+[2026-12-16 17:47:26.448] [INF] [default] [NkContextFactory.cpp:105 in Create] -> [NkContextFactory] Context created: DirectX 11
+
+[2026-12-16 17:47:26.448] [INF] [default] [NkRenderer2DFactory.cpp:39 in Create] -> [NkRenderer2DFactory] Creating 2D renderer for API: DirectX 11
+[2026-12-16 17:47:26.466] [INF] [default] [NkDX11Renderer2D.cpp:317 in Initialize] -> [NkDX11-2D] Initialized
+[2026-12-16 17:47:26.466] [INF] [default] [NkRenderer2DFactory.cpp:102 in Create] -> [NkRenderer2DFactory] 2D renderer created: DirectX 11
+[2026-12-16 17:47:26.484] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 16px
+
+[2026-12-16 17:47:26.486] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/NotoSans-Regular.ttf(569208o)
+
+[2026-12-16 17:47:26.501] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/NotoSansSC-Regular.ttf(10559284o)
+
+[2026-12-16 17:47:27.003] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():31862 glyphes rasterises, atlas 4096x4096, 50912 points non nuls
+
+[2026-12-16 17:47:27.419] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-16 17:47:27.442] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2045 glyphes rasterises, atlas 1024x1024, 1598 points non nuls
+
+[2026-12-16 17:47:27.477] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-16 17:47:27.496] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2045 glyphes rasterises, atlas 1024x1024, 1598 points non nuls
+
+[2026-12-16 17:47:27.528] [INF] [default] [: in ] -> [nkcode] dossier de l'executable : C:/Users/Utilisateur/AppData/Local/Programs/NKCode
+[2026-12-16 17:47:27.528] [INF] [default] [: in ] -> [nkcode] emplacement : C:\Users\Utilisateur\AppData\Local\NKCode\emplacement.cfg (deja a jour)
+[2026-12-16 17:47:27.528] [INF] [default] [: in ] -> [nkcode] Jenga EMBARQUE actif (aucun Python systeme requis)
+[2026-12-16 17:47:27.541] [INF] [default] [: in ] -> [nkcode] constructions : Jenga embarque, dans NKCode (aucun Python a installer)
+[2026-12-16 17:47:27.551] [INF] [default] [NkAppIcons.h:238 in NkChargerJeuIcones] -> [NKCode] textures (logo, icones) : C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/textures/
+
+[2026-12-16 17:47:27.564] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? actuel ? (Actuel) catalogue : C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/textures/icon/
+
+[2026-12-16 17:47:27.564] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? pastilles ? (Pastilles) integre : C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/extensions/pastilles/
+
+[2026-12-16 17:47:27.564] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? trait ? (Trait) catalogue : C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/extensions/trait/
+
+[2026-12-16 17:47:28.221] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-16 17:47:28.287] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 15px
+
+[2026-12-16 17:47:28.289] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/NotoSans-Regular.ttf(569208o)
+
+[2026-12-16 17:47:28.310] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/NotoSansSC-Regular.ttf(10559284o)
+
+[2026-12-16 17:47:28.909] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():31862 glyphes rasterises, atlas 4096x4096, 45728 points non nuls
+
+[2026-12-16 17:47:29.478] [INF] [default] [: in ] -> [term] demarre dans: C:/Users/Utilisateur/Desktop/CHARAU/TONTINE
+[2026-12-16 17:47:46.781] [INF] [default] [: in ] -> [jenga-embed] NKCode est lance sans console : flux standard absents a la creation de l'interpreteur : stdout stderr stdin
+[2026-12-16 17:47:46.782] [INF] [default] [: in ] -> [jenga] info (embarque) : 25 ligne(s), 0 projet(s), 6 chaine(s) de compilation
+[2026-12-16 17:47:55.474] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-16 17:47:55.489] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-16 17:47:55.515] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1615 points non nuls
+
+[2026-12-16 17:47:55.567] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-16 17:47:55.591] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2045 glyphes rasterises, atlas 1024x1024, 1598 points non nuls
+
+[2026-12-16 17:48:03.829] [INF] [default] [: in ] -> [ac] index projet PRET: 1618 types, 12517 membres, 1541 fonctions
+[2026-12-16 17:48:21.560] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-16 17:48:21.563] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-16 17:48:21.592] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1461 points non nuls
+
+[2026-12-16 17:48:21.631] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\consola.ttf(459180o)
+
+[2026-12-16 17:48:21.634] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-16 17:48:21.656] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2302 glyphes rasterises, atlas 1024x1024, 1412 points non nuls
+
+[2026-12-16 17:48:21.692] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\consolab.ttf(397896o)
+
+[2026-12-16 17:48:21.695] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-16 17:48:21.714] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2214 glyphes rasterises, atlas 1024x1024, 1539 points non nuls
+
+[2026-12-16 17:48:21.737] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-16 17:48:21.740] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-16 17:48:21.761] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1528 points non nuls
+
+[2026-12-16 17:48:21.798] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-16 17:48:21.801] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-16 17:48:21.825] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1346 points non nuls
+
+[2026-12-16 17:48:21.845] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-16 17:48:21.847] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-16 17:48:21.876] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1429 points non nuls
+
+[2026-12-16 17:48:21.902] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\consola.ttf(459180o)
+
+[2026-12-16 17:48:21.905] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-16 17:48:21.921] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2302 glyphes rasterises, atlas 1024x1024, 1467 points non nuls
+
+[2026-12-16 17:48:21.941] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-16 17:48:21.944] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-16 17:48:21.962] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1753 points non nuls
+
+[2026-12-16 17:48:21.992] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Medium.ttf(342808o)
+
+[2026-12-16 17:48:21.994] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-16 17:48:22.014] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1690 points non nuls
+
+[2026-12-16 18:03:45.655] [INF] [default] [: in ] -> [jenga] info (embarque) : 26 ligne(s), 1 projet(s), 6 chaine(s) de compilation
+[2026-12-16 18:03:54.150] [INF] [default] [: in ] -> [lsp] compile_commands.json : 0 entree(s)
+[2026-12-16 18:03:54.188] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/Utilisateur/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-16 18:03:57.074] [INF] [default] [: in ] -> [chk] git indisponible ici - bascule sur le balayage maison
+[2026-12-16 18:04:01.461] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-16 18:07:06.412] [INF] [default] [: in ] -> [jenga] info (embarque) : 25 ligne(s), 0 projet(s), 6 chaine(s) de compilation
+[2026-12-16 18:09:57.647] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2041.65 ms : porte(s) R(saisie reservee) ; popupDepth 1 ; sources ouvertes : question de fermeture
+[2026-12-16 18:32:01.377] [INF] [default] [NkEditorShell.cpp:227 in NkGelBilanSession] -> [gel] NKCode - IDE (Jenga) : 0 episode(s) signale(s) ; pire masquage continu de la session 30269 image(s) (1.32577e+06 ms), porte(s) O(souris sur popup)+R(saisie reservee)
+[2026-12-16 18:32:01.379] [INF] [default] [NkEditorShell.cpp:1335 in Run] -> [entree] NKCode - IDE (Jenga) : 0 transition(s) de bouton arrivee(s) entre deux images et rendue(s) a l'image suivante (aucune perdue)
+[2026-12-16 18:32:01.380] [INF] [default] [NkEditorShell.cpp:1342 in Run] -> [repos] NKCode - IDE (Jenga) : 85187 image(s) a pleine cadence, 901 image(s) de repos en 2673.5 s
+[2026-12-16 18:32:01.665] [INF] [default] [NkDX11Renderer2D.cpp:520 in Shutdown] -> [NkDX11-2D] Shutdown
+[2026-12-16 18:32:01.771] [INF] [default] [NkDX11Context.cpp:363 in Shutdown] -> [NkDX11] Shutdown OK
+
