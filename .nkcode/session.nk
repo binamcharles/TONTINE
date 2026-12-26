@@ -1,15 +1,5 @@
 nksession/2
-active 6
+active 1
 ui 0 1
-F 0 0 0 0 0 C:/Users/Utilisateur/Desktop/CHARAU/TONTINE/.gitignore
-F 0 0 0 0 0 C:/Users/Utilisateur/Desktop/CHARAU/TONTINE/TONTINE.jenga
-F 36 6 0 0 0 C:/Users/Utilisateur/Desktop/CHARAU/TONTINE/modele/operation.h
-F 5 21 0 0 0 C:/Users/Utilisateur/Desktop/CHARAU/TONTINE/modele/membre.h
-F 14 32 0 0 14 C:/Users/Utilisateur/Desktop/CHARAU/TONTINE/modele/tontine.h
-F 10 60 0 0 0 C:/Users/Utilisateur/Desktop/CHARAU/TONTINE/modele/operation.cpp
-F 2 43 0 0 0 C:/Users/Utilisateur/Desktop/CHARAU/TONTINE/modele/membre.cpp
-F 0 20 0 0 0 C:/Users/Utilisateur/Desktop/CHARAU/TONTINE/modele/tontine.cpp
-F 7 18 0 0 0 C:/Users/Utilisateur/Desktop/CHARAU/TONTINE/ecran/application.h
-F 9 52 0 1 0 C:/Users/Utilisateur/Desktop/CHARAU/TONTINE/ecran/etat_de_ecran.cpp
-F 7 18 0 0 0 C:/Users/Utilisateur/Desktop/CHARAU/TONTINE/ecran/etat_de_ecran.h
-F 0 0 0 0 0 C:/Users/Utilisateur/Desktop/CHARAU/TONTINE/ecran/application.cpp
+F 16 31 0 1 0 C:/Users/Utilisateur/Desktop/CHARAU/TONTINE/ecran/etat_de_ecran.cpp
+F 0 0 0 0 0 C:/Users/Utilisateur/Desktop/TONTINE/TONTINE/EQUIPE.md

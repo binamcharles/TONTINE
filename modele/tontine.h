@@ -3,6 +3,7 @@
 #include <vector>
 #include "operation.h"
 #include "membre.h"
+#include "reglement.h"
 
 class tontine {
 public:
@@ -29,10 +30,18 @@ public:
     int numero_seance() const;
     int beneficiaire() const;
     void seance_suivante();
+    
+    reglement& obtenir_reglement();
+    const  reglement& obtenir_reglement() const ;
+    
+    bool cotiser_reglementaire(int id);
+    bool penaliser_retard(int id);
+    bool preter_reglementaire(int id, long montant);
 
 private:
     int indice_membre(int id) const;
     bool est_actif(int id) const;
+    reglement m_reglement;
 
     std::vector<membre> m_membres;
     std::vector<operation*> m_operations;

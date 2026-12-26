@@ -11,3 +11,5 @@ Build/
 # Python
 __pycache__/
 *.py[cod]
+
+.nkcode/

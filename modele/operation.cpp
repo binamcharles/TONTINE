@@ -15,6 +15,7 @@
    int pret::echeance() const{
        return m_echeance;
    }
+   int pret:: taux() const{ return m_taux;}
    long remboursement::effet_sur_la_caisse() const{ return montant();}
    const char* remboursement:: type() const{ return "remboursement";}
    long distribution::effet_sur_la_caisse() const{ return -montant();}

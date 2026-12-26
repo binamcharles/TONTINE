@@ -23,7 +23,7 @@
 
          bool tontine::cotiser(int id, long montant) {
              if (!est_actif(id) || montant <= 0) return false;
-             operation* op = new cotisation(id, montant);
+             operation* op = new cotisation(id, montant, numero_seance());
              m_caisse += op->effet_sur_la_caisse();
              m_operations.push_back(op);
              return true;
@@ -31,7 +31,7 @@
 
          bool tontine::penaliser(int id, long montant) {
              if (!est_actif(id) || montant <= 0) return false;
-             operation* op = new penalite(id, montant);
+             operation* op = new penalite(id, montant, numero_seance());
              m_caisse += op->effet_sur_la_caisse();
              m_operations.push_back(op);
              return true;
@@ -39,7 +39,7 @@
 
          bool tontine::preter(int id, long montant, int taux, int echeance) {
              if (!est_actif(id) || montant <= 0 || montant > m_caisse) return false;
-             pret* p = new pret(id, montant, taux, echeance);
+             pret* p = new pret(id, montant, taux, echeance, numero_seance());
              m_caisse += p->effet_sur_la_caisse();
              m_prets.push_back(p);
              return true;
@@ -48,7 +48,10 @@
          bool tontine::rembourser_pret(int id) {
              for (int i = 0; i < (int)m_prets.size(); i++) {
                  if (m_prets[i]->membre_id() == id) {
-                     m_caisse += m_prets[i]->montant_du();
+                     long montant = m_prets[i]->montant_du();
+                 operation* op = new remboursement(id, montant, numero_seance());    
+                     m_caisse += op->effet_sur_la_caisse();
+                     m_operations.push_back(op);
                      delete m_prets[i];
                      m_prets.erase(m_prets.begin() + i);
                      return true;
@@ -109,4 +112,29 @@
          bool tontine::est_actif(int id) const {
              int i = indice_membre(id);
              return i >= 0 && m_membres[i].actif();
-         }
+             }
+             reglement& tontine::obtenir_reglement() {
+                 return m_reglement;
+             }
+
+             const reglement& tontine::obtenir_reglement() const {
+                 return m_reglement;
+             }
+
+             bool tontine::cotiser_reglementaire(int id) {
+                 return cotiser(id, m_reglement.montant_cotisation());
+             }
+
+             bool tontine::penaliser_retard(int id) {
+                 return penaliser(id, m_reglement.penalite_retard());
+             }
+
+             bool tontine::preter_reglementaire(int id, long montant) {
+                 int taux = m_reglement.taux_interet();
+
+                 int echeance = numero_seance()
+                              + m_reglement.delai_remboursement();
+
+                 return preter(id, montant, taux, echeance);
+             }
+         

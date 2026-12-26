@@ -39,15 +39,8 @@ with workspace("TONTINE"):
         language("C++")
         cppdialect("C++17")
         location("test")
-        includedirs(["../Modele"])
-        links(["Modele"])
-        dependson(["Modele"])
+        includedirs(["../modele"])
+        links(["modele"])
+        dependson(["modele"])
         files(["*.cpp"])
 
-    # Project: ecran
-    with project("ecran"):
-        windowedapp()
-        language("C++")
-        cppdialect("C++17")
-        location("ecran")
-        files(["*.cpp"])

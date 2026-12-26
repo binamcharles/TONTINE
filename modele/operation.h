@@ -16,14 +16,14 @@
     };
     class cotisation : public operation{
         public :
-        cotisation(int membre_id, long montant) : operation(membre_id,montant){}
+        cotisation(int membre_id, long montant, int seance=1) : operation(membre_id,montant, seance){}
        long effet_sur_la_caisse()  const override;
        const char* type() const override;
 
     };
     class pret : public operation{
         public:
-        pret(int membre_id, long montant, int taux, int echeance) : operation(membre_id,montant), m_echeance(echeance), m_taux(taux){}
+        pret(int membre_id, long montant, int taux, int echeance, int seance=1) : operation(membre_id,montant, seance), m_echeance(echeance), m_taux(taux){}
         long effet_sur_la_caisse() const override ;
         long montant_du() const ;
         int echeance() const;
@@ -35,7 +35,7 @@
     };
     class penalite : public operation{
         public:
-        penalite(int membre_id, long montant) : operation(membre_id, montant){}
+        penalite(int membre_id, long montant, int seance=1) : operation(membre_id, montant,seance){}
         long effet_sur_la_caisse() const override;
         const char* type() const override;
     };

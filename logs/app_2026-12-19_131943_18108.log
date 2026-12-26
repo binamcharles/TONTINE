@@ -1,0 +1,83 @@
+[2026-12-19 13:19:43.593] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 26px
+
+[2026-12-19 13:19:43.617] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 2048x2048, 2920 points non nuls
+
+[2026-12-19 13:19:43.629] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 21px
+
+[2026-12-19 13:19:43.642] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 2048x2048, 2125 points non nuls
+
+[2026-12-19 13:19:43.652] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 16px
+
+[2026-12-19 13:19:43.663] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 1024x1024, 1348 points non nuls
+
+[2026-12-19 13:19:43.674] [INF] [default] [NkAppFonts.h:25 in NkLoadFallbackFonts] -> [NKCode] polices de repli : C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/
+
+[2026-12-19 13:19:43.722] [WRN] [default] [NkContextFactory.cpp:46 in Create] -> [NkContextFactory][DBG] Create begin api=DirectX 11
+[2026-12-19 13:19:43.722] [INF] [default] [NkGpuPolicy.cpp:114 in ApplyPreContext] -> [NkGpuPolicy] api=DirectX 11 pref=Default vendor=Any adapterIndex=-1
+[2026-12-19 13:19:43.722] [WRN] [default] [NkContextFactory.cpp:95 in Create] -> [NkContextFactory][DBG] Context allocated ptr=0x253043bdba8
+[2026-12-19 13:19:43.722] [WRN] [default] [NkContextFactory.cpp:97 in Create] -> [NkContextFactory][DBG] Initialize begin
+[2026-12-19 13:19:43.752] [INF] [default] [NkDX11Context.cpp:208 in CreateDeviceAndSwapchain] -> [NkDX11] D3D11CreateDevice OK with 11_1+ (chosen FL=0xB100)
+
+[2026-12-19 13:19:43.752] [INF] [default] [NkDX11Context.cpp:242 in CreateDeviceAndSwapchain] -> [NkDX11] Using adapter #0 vendor=0x8086 device=0x1616
+
+[2026-12-19 13:19:43.758] [INF] [default] [NkDX11Context.cpp:269 in CreateDeviceAndSwapchain] -> [NkDX11] Device+Swapchain OK (feature level B100, VRAM 128 MB)
+
+[2026-12-19 13:19:43.762] [INF] [default] [NkDX11Context.cpp:144 in Initialize] -> [NkDX11] Ready a?" DirectX 11 | VRAM 128 MB
+
+[2026-12-19 13:19:43.762] [WRN] [default] [NkContextFactory.cpp:103 in Create] -> [NkContextFactory][DBG] Initialize success
+[2026-12-19 13:19:43.762] [INF] [default] [NkContextFactory.cpp:105 in Create] -> [NkContextFactory] Context created: DirectX 11
+
+[2026-12-19 13:19:43.762] [INF] [default] [NkRenderer2DFactory.cpp:39 in Create] -> [NkRenderer2DFactory] Creating 2D renderer for API: DirectX 11
+[2026-12-19 13:19:43.778] [INF] [default] [NkDX11Renderer2D.cpp:317 in Initialize] -> [NkDX11-2D] Initialized
+[2026-12-19 13:19:43.778] [INF] [default] [NkRenderer2DFactory.cpp:102 in Create] -> [NkRenderer2DFactory] 2D renderer created: DirectX 11
+[2026-12-19 13:19:43.796] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 16px
+
+[2026-12-19 13:19:43.798] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/NotoSans-Regular.ttf(569208o)
+
+[2026-12-19 13:19:43.808] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/NotoSansSC-Regular.ttf(10559284o)
+
+[2026-12-19 13:19:44.325] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():31862 glyphes rasterises, atlas 4096x4096, 50912 points non nuls
+
+[2026-12-19 13:19:44.673] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-19 13:19:44.691] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2045 glyphes rasterises, atlas 1024x1024, 1598 points non nuls
+
+[2026-12-19 13:19:44.726] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-19 13:19:44.746] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2045 glyphes rasterises, atlas 1024x1024, 1598 points non nuls
+
+[2026-12-19 13:19:44.777] [INF] [default] [: in ] -> [nkcode] dossier de l'executable : C:/Users/Utilisateur/AppData/Local/Programs/NKCode
+[2026-12-19 13:19:44.778] [INF] [default] [: in ] -> [nkcode] emplacement : C:\Users\Utilisateur\AppData\Local\NKCode\emplacement.cfg (deja a jour)
+[2026-12-19 13:19:44.778] [INF] [default] [: in ] -> [nkcode] Jenga EMBARQUE actif (aucun Python systeme requis)
+[2026-12-19 13:19:44.794] [INF] [default] [: in ] -> [nkcode] constructions : Jenga embarque, dans NKCode (aucun Python a installer)
+[2026-12-19 13:19:45.121] [INF] [default] [NkAppIcons.h:238 in NkChargerJeuIcones] -> [NKCode] textures (logo, icones) : C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/textures/
+
+[2026-12-19 13:19:45.137] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? actuel ? (Actuel) catalogue : C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/textures/icon/
+
+[2026-12-19 13:19:45.137] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? pastilles ? (Pastilles) integre : C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/extensions/pastilles/
+
+[2026-12-19 13:19:45.137] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? trait ? (Trait) catalogue : C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/extensions/trait/
+
+[2026-12-19 13:19:45.623] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-19 13:19:45.643] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 15px
+
+[2026-12-19 13:19:45.644] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/NotoSans-Regular.ttf(569208o)
+
+[2026-12-19 13:19:45.655] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/Utilisateur/AppData/Local/Programs/NKCode/data/fonts/NotoSansSC-Regular.ttf(10559284o)
+
+[2026-12-19 13:19:46.283] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():31862 glyphes rasterises, atlas 4096x4096, 45728 points non nuls
+
+[2026-12-19 13:19:46.778] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-19 13:19:46.798] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2045 glyphes rasterises, atlas 1024x1024, 1598 points non nuls
+
+[2026-12-19 13:19:46.820] [INF] [default] [: in ] -> [ac] index projet PRET: 1630 types, 12662 membres, 1555 fonctions
+[2026-12-19 13:19:46.918] [INF] [default] [: in ] -> [term] demarre dans: C:/Users/Utilisateur/Desktop/TONTINE/TONTINE
+[2026-12-19 13:19:53.078] [INF] [default] [: in ] -> [jenga-embed] NKCode est lance sans console : flux standard absents a la creation de l'interpreteur : stdout stderr stdin
+[2026-12-19 13:19:53.078] [INF] [default] [: in ] -> [jenga] info (embarque) : 28 ligne(s), 3 projet(s), 6 chaine(s) de compilation
+[2026-12-19 13:19:54.322] [INF] [default] [: in ] -> [lsp] compile_commands.json : 7 entree(s)
+[2026-12-19 13:19:54.393] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/Utilisateur/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-19 13:19:55.037] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-19 13:19:55.612] [INF] [default] [: in ] -> [lsp] 16 diagnostic(s) <- C:\Users\Utilisateur\Desktop\CHARAU\TONTINE\ecran\etat_de_ecran.cpp
+[2026-12-19 13:20:07.453] [INF] [default] [: in ] -> [lsp] 16 diagnostic(s) <- C:\Users\Utilisateur\Desktop\TONTINE\TONTINE\ecran\application.cpp
+[2026-12-19 13:20:42.847] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2015.64 ms : porte(s) O(souris sur popup)+R(saisie reservee) ; popupDepth 1 ; sources ouvertes : question de fermeture
